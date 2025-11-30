@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillNest - Learn Anything</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- =================== NAVBAR =================== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-3 text-primary" href="#">SkillNest</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto fw-semibold">
+                <li class="nav-item"><a class="nav-link me-3" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link me-3" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link me-3" href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- =================== HERO SECTION =================== -->
+<section class="hero-section text-center text-white d-flex align-items-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Upgrade Your Skills with SkillNest</h1>
+        <p class="lead mt-3">Browse courses, learn visually, take quizzes, and track your progress.</p>
+        <a href="courses.html" class="btn btn-primary btn-lg mt-3 px-4 py-2">Explore Courses</a>
+    </div>
+</section>
+
+<!-- =================== TRENDING COURSES =================== -->
+<section class="container my-5">
+    <h2 class="fw-bold mb-4">🔥 Trending Courses</h2>
+
+    <div class="row" id="trendingCourses"></div>
+</section>
+
+<!-- =================== CATEGORIES =================== -->
+<section class="container my-5">
+    <h2 class="fw-bold mb-4">📚 Categories</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="category-box p-4 shadow-sm text-center rounded">Programming</div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="category-box p-4 shadow-sm text-center rounded">Web Development</div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="category-box p-4 shadow-sm text-center rounded">Data Science</div>
+        </div>
+    </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">© 2025 SkillNest — Learn, Grow & Achieve</p>
+</footer>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- App JS -->
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
